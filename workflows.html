@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI workflows · Tan Kiat Lun</title>
+  <meta name="description" content="Claude skills and AI flows by Tan Kiat Lun: client invoicing, warranty tracking and ads invoice reading, each run with one instruction.">
+  <meta property="og:title" content="Tan Kiat Lun: AI workflows and websites">
+  <meta property="og:description" content="Each project drawn as a train line: every station is a step the workflow now does for you.">
+  <meta property="og:url" content="https://portfolio.kiatlun.com">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1E2935">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="sign">
+    <div class="sign__bar wrap">
+      <a class="brand" href="index.html" aria-label="Tan Kiat Lun, home">
+        <span class="roundel" aria-hidden="true">KL</span>
+        <span>Tan Kiat Lun</span>
+      </a>
+      <nav class="sitenav" aria-label="Pages">
+        <a href="index.html">Home</a>
+        <a href="workflows.html" aria-current="page">AI workflows</a>
+        <a href="builds.html">Websites and apps</a>
+        <a href="work-with-me.html">Work with me</a>
+      </nav>
+    </div>
+    <div class="pagehero wrap">
+      <h1>AI workflows</h1>
+      <p class="hero__lede">One instruction starts the line. The AI handles every stop after it, and you only step in at the end.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="group wrap" aria-label="Workflow lines">
+      <!-- PROJECT: copy one <article class="route"> block to add a new line -->
+      <article class="route" id="ai1" style="--line: var(--red)">
+        <header class="route__head">
+          <span class="code code--lg">AI1</span>
+          <div>
+            <h3>Bill-client invoicing</h3>
+            <p class="route__what">A Claude skill for Ripple Media's client billing. Say "bill my client" and the whole invoicing routine runs in one go.</p>
+          </div>
+        </header>
+        <ol class="strip">
+          <li><span class="stop" aria-hidden="true"></span><b>You say</b> "Bill my client"</li>
+          <li><span class="stop" aria-hidden="true"></span><b>Invoice PDF</b> numbered and made</li>
+          <li><span class="stop" aria-hidden="true"></span><b>Google Drive</b> filed in the client's folder</li>
+          <li><span class="stop" aria-hidden="true"></span><b>Invoice Tracker</b> new row logged</li>
+          <li class="end"><span class="stop" aria-hidden="true"></span><b>Gmail draft</b> PDF attached, ready for you to send</li>
+        </ol>
+        <p class="route__stack"><span>Runs on</span> Claude, Google Drive, Google Sheets, Gmail</p>
+      </article>
+
+      <article class="route" id="ai2" style="--line: var(--green)">
+        <header class="route__head">
+          <span class="code code--lg">AI2</span>
+          <div>
+            <h3>Warranty Tracker</h3>
+            <p class="route__what">A Claude skill that turns any electronics receipt into a tracked warranty, so nothing expires unnoticed.</p>
+          </div>
+        </header>
+        <ol class="strip">
+          <li><span class="stop" aria-hidden="true"></span><b>Receipt in</b> photo or PDF</li>
+          <li><span class="stop" aria-hidden="true"></span><b>Details read</b> product, date, warranty</li>
+          <li><span class="stop" aria-hidden="true"></span><b>Service centre</b> Singapore location found</li>
+          <li><span class="stop" aria-hidden="true"></span><b>Google Drive</b> PDF copy filed</li>
+          <li class="end"><span class="stop" aria-hidden="true"></span><b>Tracker sheet</b> row added, expiry reminder set</li>
+        </ol>
+        <p class="route__stack"><span>Runs on</span> Claude, Google Drive, Google Sheets</p>
+      </article>
+
+      <article class="route" id="ai3" style="--line: var(--purple)">
+        <header class="route__head">
+          <span class="code code--lg">AI3</span>
+          <div>
+            <h3>Ads invoice reader</h3>
+            <p class="route__what">An AI flow that reads ad platform invoices and pulls out the details, so nobody retypes them by hand.</p>
+          </div>
+        </header>
+        <ol class="strip">
+          <li><span class="stop" aria-hidden="true"></span><b>Ads invoice in</b> PDF from the ad platform</li>
+          <li><span class="stop" aria-hidden="true"></span><b>AI reads it</b> text recognised (OCR)</li>
+          <li><span class="stop" aria-hidden="true"></span><b>Details pulled out</b> dates, amounts, account</li>
+          <li class="end"><span class="stop" aria-hidden="true"></span><b>Ready for records</b> no manual retyping</li>
+        </ol>
+        <p class="route__stack"><span>Runs on</span> AI document reading (OCR)</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="terminus" id="contact">
+    <div class="wrap">
+      <p class="terminus__kicker" aria-hidden="true"><span class="stop"></span></p>
+      <h2>Next stop: your workflow.</h2>
+      <p>Tell me the task your team repeats every week. I'll show you where AI can take it off your hands.</p>
+      <div class="actions">
+        <a class="btn btn--go" href="https://wa.me/6597115583?text=Hi%20Kiat%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">WhatsApp me</a>
+        <a class="btn btn--ghost" href="mailto:tankiatlun@gmail.com">Email tankiatlun@gmail.com</a>
+      </div>
+      <p class="terminus__small">© 2026 Tan Kiat Lun, Singapore</p>
+    </div>
+  </footer>
+</body>
+</html>
