@@ -5,7 +5,7 @@ Tan Kiat Lun's project portfolio. Plain HTML and CSS, no build step.
 Pages:
 - `index.html`: Home (network board, AI1 preview, links to the two project pages)
 - `workflows.html`: AI workflows (AI1, AI2, AI3)
-- `builds.html`: Websites and apps (WB1, WB2, AP1)
+- `builds.html`: Websites and apps (WB1, WB2, WB3, AP1)
 - `work-with-me.html`: the three "exits" for businesses, schools and hiring teams
 
 Adding a project: copy one `<article class="route">` block on the right page, then add a row to the "Lines on this network" list in `index.html`.
